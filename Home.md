@@ -33,9 +33,10 @@ HR_per_400 = 4*3 + (20-4)*0 = 12
 So this hitter would be expected to hit 12 HR every 400 PA against this pitcher.
 
 ## Rating hitters
-
-## Rating defense
+[Rating hitters](https://github.com/patsen29/showdown/wiki/Rating-hitters)
 
 ## Rating pitchers
+[Rating pitchers](https://github.com/patsen29/showdown/wiki/Rating-pitchers)
 
 ## Assigning points
+[Assigning points](https://github.com/patsen29/showdown/wiki/Assigning-points)
