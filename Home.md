@@ -3,7 +3,7 @@
 ## wOBA
 Most of my material uses wOBA as a single metric to find the strength of a hitting line. The intention is to weigh baseball events in a simple linear way to estimate runs, better than OPS or other metrics.
 
-wOBA = (0.7*BB + 0.9*1B + 1.25*2B + 1.6*3B + 2*HR) / PA
+`wOBA = (0.7*BB + 0.9*1B + 1.25*2B + 1.6*3B + 2*HR) / PA`
 
 ## Advantage and baseline
 
@@ -19,13 +19,16 @@ Consequently, pitcher advantage is (20-Adv), so it helps to keep bAdv as a key p
 
 Whenever two players match up, the 400 resulting combinations can be shown as a function of advantage, and each player's charts.
 
-Result_per_400 = bAdv*bChart + pAdv*pChart
+`Result_per_400 = bAdv*bChart + pAdv*pChart`
 
 So if a hitter with OB 8 and 18-20 HR, faces off against a pitcher with Ctrl +4, and no HR,
 
+```
 bAdv = OB - Ctrl = 8 - 4 = 4
+
 HR_per_400 = bAdv*bChart + pAdv*pChart
 HR_per_400 = 4*3 + (20-4)*0 = 12
+```
 
 So this hitter would be expected to hit 12 HR every 400 PA against this pitcher.
 
