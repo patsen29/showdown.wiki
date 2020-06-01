@@ -16,7 +16,7 @@ TODO: Scale factor = .947/lgwOBA*.342
 TODO: potential_ob = (320 - out_per_400)/12 + 3.4 (by outs)
 
 ## Step 4: Remove pitcher quota
-TODO: baseline pitcher chart = 16.02 out, 4.32 out, 1.14 bb, 2.01 1b, 0.74 2b, 0.00 3b, 0.09 hr (.186 wOBA)
+TODO: baseline pitcher chart = +3.4 ctrl, 16.02 out, 4.32 out, 1.14 bb, 2.01 1b, 0.74 2b, 0.00 3b, 0.09 hr (.186 wOBA)
 ```
 chart_1B+ = (0.43 * sb_per_400) / bAdv
 ```
