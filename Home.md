@@ -3,7 +3,15 @@
 ## wOBA
 Most of my material uses wOBA as a single metric to find the strength of a hitting line. The intention is to weigh baseball events in a simple linear way to estimate runs, better than OPS or other metrics.
 
-`wOBA = (0.7*BB + 0.9*1B + 1.25*2B + 1.6*3B + 2*HR) / PA`
+`wOBA = (0.7×BB + 0.9×1B + 1.25×2B + 1.6×3B + 2.0×HR) / PA`
+
+Alternatively, instead of calculating 1B, we can use hits, and write the formula as follows:
+
+`wOBA = (0.7×BB + 0.9×H + 0.35×2B + 0.7×3B + 1.1×HR) / PA`
+
+For pitchers, we typically don't have 1B/2B/3B splits. So I use H-HR, and assume average splits. Given how loose the doubles are on their chart, this is fine.
+
+`wOBA_pitching = (0.7*BB + 0.991*(H-HR) + 2.0*HR) / BFP`
 
 ## Advantage and baseline
 
@@ -11,7 +19,7 @@ Every batter and pitcher has a chart with 20 results, and Ctrl/OB makes a slidin
 
 If a hitter has OB 9, and faces a pitcher with Control 5, then rolls of 1-4 will be batter advantage, and 5-20 will be pitcher advantage. Since the batter gets advantage 4 times out of 20, and this is just the difference between OB and Ctrl, we can write this as:
 
-bAdv = OB - Ctrl
+`bAdv = OB - Ctrl`
 
 Consequently, pitcher advantage is (20-Adv), so it helps to keep bAdv as a key part of the formula.
 
