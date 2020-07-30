@@ -27,7 +27,7 @@ Example: Trout from above
 - 1B: 118.9 - 17.7 - 5.2 - 19.6 = 76.4
 - SB remains the same, at 31.3
 - Outs: 400 - Hits - BB = 400 - 118.9 - 43.7 = 237.4
-- SO: adjusted_out × base_SO / (base_AB - base_SO) = 237.4 × 139 / (559-182) = 87.5
+- SO: adjusted_out × base_SO / (base_AB - base_H) = 237.4 × 139 / (559-182) = 87.5
 - Adjusted wOBA: (0.7×BB + 0.9×1B + 1.25×2B + 1.6×3B + 2×HR) / 400 = .423
 
 ## Step 3: Pick an On Base value
