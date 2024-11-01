@@ -57,6 +57,15 @@ TODO: Out 2-6 (6 in 01 only), chart wOBA shouldn't be higher than 1.050, or lowe
 |1.3 to 9.2|  B  |
 |0 to 1.2  |  C  |
 
+### Advanced speed
+To use full 8-24 speed, you can use the following system:
+
+* Use spF = (3×3B + SB) / PA × 400 as a speed factor
+* If spF > 18.8, then speed A: 14.8 + .16(spF)
+* If spF > 5.2, then speed B: 10.8 + .37(spF)
+* Otherwise, speed C: 9.8+.51(spF), with some zero's dropping to 9.
+
+
 ## Step 7: Defense
 It took about 25 games at a position to qualify in 01. That might be too strict?
 
